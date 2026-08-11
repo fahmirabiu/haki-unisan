@@ -1,0 +1,181 @@
+/* Inventori HAKI — Admin module */
+.inv-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.inv-filters {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 0.65rem;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    background: var(--ae-surface, #fff);
+    border: 1px solid var(--ae-border, #e5e7eb);
+    border-radius: 12px;
+}
+
+.inv-filters input,
+.inv-filters select {
+    width: 100%;
+    padding: 0.55rem 0.7rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    font-family: inherit;
+}
+
+.inv-table-wrap {
+    overflow-x: auto;
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+}
+
+.inv-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.86rem;
+}
+
+.inv-table th,
+.inv-table td {
+    padding: 0.75rem 0.85rem;
+    border-bottom: 1px solid #f1f5f9;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.inv-table th {
+    background: #f8fafc;
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748b;
+}
+
+.inv-table tbody tr:hover {
+    background: #f8fafc;
+}
+
+.inv-bulk-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    padding: 0.75rem 1rem;
+    background: #f0f9ff;
+    border: 1px solid #bae6fd;
+    border-radius: 10px;
+    margin-bottom: 1rem;
+}
+
+.inv-chart-box {
+    height: 280px;
+    position: relative;
+}
+
+.inv-chart-box--sm {
+    height: 240px;
+    max-width: 320px;
+    margin: 0 auto;
+}
+
+.inv-detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 340px;
+    gap: 1rem;
+}
+
+.inv-preview {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    overflow: hidden;
+    min-height: 200px;
+    background: #f8fafc;
+}
+
+.inv-preview iframe,
+.inv-preview img {
+    width: 100%;
+    min-height: 280px;
+    border: 0;
+}
+
+.inv-file-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.inv-file-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.5rem 0;
+    border-bottom: 1px dashed #e2e8f0;
+}
+
+.inv-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.ae-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.55rem 0.95rem;
+    border-radius: 9px;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.ae-btn--primary {
+    background: linear-gradient(135deg, #6366f1, #0891b2);
+    color: #fff;
+}
+
+.ae-btn--outline {
+    background: #fff;
+    border: 1px solid #cbd5e1;
+    color: #334155;
+}
+
+.ae-btn--danger {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.ae-btn:hover {
+    transform: translateY(-1px);
+}
+
+@media (max-width: 900px) {
+    .inv-detail-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media print {
+    .ae-sidebar,
+    .ae-topbar,
+    .inv-no-print {
+        display: none !important;
+    }
+
+    .ae-main {
+        margin: 0 !important;
+    }
+}
